@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5ef;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.form-box {
+  background: white;
+  width: 450px;
+  max-width: 100%;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+h1 {
+  text-align: center;
+  color: #333b32;
+  font-size: 26px;
+  line-height: 1.3;
+  margin-bottom: 10px;
+  white-space: normal;
+}
+
+.form-box > p {
+  text-align: center;
+  color: gray;
+  margin: 10px 0 30px;
+}
+
+h2 {
+  margin: 25px 0 20px;
+  color: #333b32;
+}
+
+.progress {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1;
+}
+
+.circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #ddd;
+  color: #555;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.circle.active {
+  background: #536b4f;
+  color: white;
+}
+
+.progress-line {
+  height: 5px;
+  background: #ddd;
+  margin-top: -21px;
+  position: relative;
+}
+
+.progress-fill {
+  height: 5px;
+  background: #536b4f;
+  transition: width 0.3s;
+}
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+}
+
+input:focus {
+  border-color: #536b4f;
+}
+
+/* Password Eye Icon */
+.password-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+
+.password-field input {
+  flex: 1;
+  min-width: 0;
+}
+
+.password-field span {
+  cursor: pointer;
+  font-size: 20px;
+  padding: 9px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  gap: 10px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.next {
+  background: #536b4f;
+  color: white;
+  margin-left: auto;
+}
+
+.previous {
+  background: #ddd;
+  color: #333;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.review p {
+  padding: 12px;
+  background: #f4f5ef;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+footer {
+  position: fixed;
+  bottom: 15px;
+  right: 20px;
+  color: gray;
+  font-size: 13px;
+}
+
+/* Success Page */
+.success-box {
+  text-align: center;
+  padding: 45px 30px;
+}
+
+.success-icon {
+  width: 65px;
+  height: 65px;
+  background: #536b4f;
+  color: white;
+  border-radius: 50%;
+  font-size: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+}
+
+.success-box h1 {
+  margin-bottom: 15px;
+  font-size: 25px;
+}
+
+.success-box p {
+  color: #666;
+  margin-top: 12px;
+}
+
+@media (max-width: 500px) {
+  .form-box {
+    padding: 25px 20px;
+  }
+}
