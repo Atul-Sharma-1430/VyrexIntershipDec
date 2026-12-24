@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f6f4ec;
+  color: #292d25;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+  width: 88%;
+  margin: auto;
+  padding: 25px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #deded2;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #687b54;
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #6e7168;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #687b54;
+}
+
+/* Hero Section */
+.hero {
+  width: 88%;
+  min-height: 590px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  padding: 60px 0;
+}
+
+.tag {
+  color: #687b54;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 68px;
+  line-height: 1.1;
+  margin: 25px 0;
+}
+
+h1 span,
+h2 span {
+  color: #687b54;
+  font-style: italic;
+}
+
+.intro {
+  color: #6e7168;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 430px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 20px;
+  background: #687b54;
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  border-radius: 3px;
+}
+
+.btn:hover {
+  background: #526442;
+}
+
+/* Hero Illustration */
+.hero-image {
+  height: 390px;
+  background: #e8e7d9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 48% 48% 4px 4px;
+}
+
+.sun {
+  width: 175px;
+  height: 175px;
+  background: #d4a66e;
+  border-radius: 50%;
+  position: absolute;
+  top: 45px;
+  right: 60px;
+}
+
+.circle {
+  width: 350px;
+  height: 260px;
+  background: #687b54;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -130px;
+  left: 20px;
+}
+
+.note {
+  position: absolute;
+  top: 125px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-5deg);
+  background: #f8f5e9;
+  padding: 20px;
+  width: 145px;
+  box-shadow: 0 10px 25px #00000020;
+}
+
+.note h2 {
+  color: #bd8750;
+}
+
+.note p {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  margin-top: 8px;
+}
+
+.bottom-text {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* About Section */
+.about {
+  background: #eeede3;
+  padding: 75px 10%;
+  text-align: center;
+}
+
+.about h2 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  margin: 15px 0;
+}
+
+.about p:last-child {
+  max-width: 600px;
+  margin: 15px auto;
+  color: #6e7168;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+/* Work Section */
+.work {
+  width: 85%;
+  margin: auto;
+  padding: 85px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.work h2 {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  margin-top: 15px;
+}
+
+.work-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px 0;
+  border-top: 1px solid #deded2;
+  border-bottom: 1px solid #deded2;
+}
+
+.work-card span {
+  color: #687b54;
+}
+
+.work-card h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.work-card p {
+  color: #6e7168;
+  font-size: 13px;
+  margin-top: 10px;
+  line-height: 1.7;
+}
+
+/* Footer */
+footer {
+  background: #e9e8dd;
+  padding: 35px 8%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+footer p {
+  color: #6e7168;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+footer a {
+  color: #687b54;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.copyright {
+  width: 100%;
+  border-top: 1px solid #d8d8cc;
+  padding-top: 18px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 50px 0;
+  }
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .hero-image {
+    height: 320px;
+  }
+
+  .work {
+    grid-template-columns: 1fr;
+  }
+
+  .about h2,
+  .work h2 {
+    font-size: 32px;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
