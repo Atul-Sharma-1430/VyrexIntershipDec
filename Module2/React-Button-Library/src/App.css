@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.container h1 {
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.container p {
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer {
+  position: fixed;
+  bottom: 18px;
+  right: 25px;
+  font-size: 14px;
+  color: #777;
+}
