@@ -14,7 +14,6 @@ body {
   font-family: Arial, sans-serif;
 }
 
-/* Header */
 header {
   width: 88%;
   margin: auto;
@@ -49,7 +48,6 @@ nav a:hover {
   color: #687b54;
 }
 
-/* Hero Section */
 .hero {
   width: 88%;
   min-height: 590px;
@@ -103,7 +101,6 @@ h2 span {
   background: #526442;
 }
 
-/* Hero Illustration */
 .hero-image {
   height: 390px;
   background: #e8e7d9;
@@ -163,7 +160,6 @@ h2 span {
   letter-spacing: 2px;
 }
 
-/* About Section */
 .about {
   background: #eeede3;
   padding: 75px 10%;
@@ -184,7 +180,6 @@ h2 span {
   font-size: 14px;
 }
 
-/* Work Section */
 .work {
   width: 85%;
   margin: auto;
@@ -226,7 +221,6 @@ h2 span {
   line-height: 1.7;
 }
 
-/* Footer */
 footer {
   background: #e9e8dd;
   padding: 35px 8%;
@@ -255,7 +249,6 @@ footer a {
   padding-top: 18px;
 }
 
-/* Mobile Responsive */
 @media (max-width: 700px) {
   header {
     flex-direction: column;
